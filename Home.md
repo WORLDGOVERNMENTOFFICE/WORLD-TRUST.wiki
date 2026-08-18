@@ -1,4 +1,4 @@
-Welcome to the WORLD-TRUST wiki
+Welcome to the World Trust Group(WTG) wiki
 
 <br>****World Trust Group
 <br>世界信托集团****
